@@ -1,4 +1,4 @@
-<img width="1920" height="2058" alt="3-undo-send" src="https://github.com/user-attachments/assets/9d85353a-8a03-49da-bf82-9e31192f80aa" /># Give yourself 30 seconds to unsend a Gmail email
+# Give yourself 30 seconds to unsend a Gmail email
 
 ## Why Bother?
 
