@@ -45,14 +45,15 @@ Add the `@modelcontextprotocol/server-filesystem` entry with the full path to yo
 ```json
 {
   "mcpServers": {
-    "my-folders": {
+    "[server-name]": {
       "command": "npx",
       "args": [
         "-y",
         "@modelcontextprotocol/server-filesystem",
-        "C:\\Path\\To\\Your\\Folder"
+        "[Path\\To\\Your\\Folder]"
       ]
     }
   }
 }
 ```
+*Placeholder brackets [ ] shown for clarity; leave them out in your actual config and swap in your server name and folder path.*
