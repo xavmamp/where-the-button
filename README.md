@@ -6,7 +6,7 @@ No walls of text, just the exact click path and annotated screenshots so you can
 
 ## Directory
 
-* [Connect a local folder to Claude Desktop](./connect-local-folder-claude-desktop/)
+* [Connect a local folder to Claude Desktop](./connect-local-folder-to-claude-desktop/)
 
 ## How to Use
 1. Browse the tip folders above or search this page (`Cmd/Ctrl + F`).
