@@ -7,6 +7,7 @@ No walls of text, just the exact click path and annotated screenshots so you can
 ## Directory
 
 * [Connect a local folder to Claude Desktop](./connect-local-folder-to-claude-desktop/)
+* [Give yourself 30 seconds to unsend a Gmail email](./give-yourself-30-seconds-to-unsend-gmail/)
 
 ## How to Use
 1. Browse the tip folders above or search this page (`Cmd/Ctrl + F`).
