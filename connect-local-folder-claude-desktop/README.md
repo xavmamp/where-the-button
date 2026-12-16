@@ -2,11 +2,11 @@
 
 ## Why Bother?
 
-Unlike `File > Open Folder...` (a one-time snapshot inside Claude Code), linking folders here gives Claude a live bridge to your hard drive:
-* **Works in regular chats & Projects:** Combine local files with chat history, web search, and other integrations
-* **Zero setup per chat:** Claude remembers your folders across every new conversation
-* **Live, two-way access:** Claude reads, creates, and edits files directly as you work (no re-uploading)
-* **Multiple folders at once:** Link several projects simultaneously so Claude can cross-reference them
+This setup is called **MCP** (Model Context Protocol): basically a universal USB-C plug that connects Claude directly to your hard drive. Unlike `File > Open Folder...` (a one-time snapshot inside Claude Code), linking folders here gives Claude a live bridge to your files so you can:
+* **Work in regular chats & Projects:** Combine local files with chat history, web search, and other integrations
+* **Skip setup per chat:** Claude remembers your folders across every new conversation
+* **Use live, two-way access:** Claude reads, creates, and edits files directly as you work (no re-uploading)
+* **Connect multiple folders at once:** Link several projects simultaneously so Claude can cross-reference them
 
 ## Where to Look
 
