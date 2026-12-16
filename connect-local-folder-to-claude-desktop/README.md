@@ -12,7 +12,7 @@ This setup is called **MCP** (Model Context Protocol): basically a universal USB
 
 * **Service:** Claude Desktop (Windows)
 * **Click Path:** `Menu (☰) > File > Settings > Desktop app > Extensions (Manage) > Edit config`
-* **Last Verified:** 15 Dec 2026
+* **Last Verified:** 16 Dec 2026
 
 > **Note:** `File > Open Folder...` opens a folder in Claude Code, not a persistent filesystem connection for regular Claude Desktop chats.
 
