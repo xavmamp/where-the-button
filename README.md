@@ -1,2 +1,14 @@
 # where-the-button
-Screenshot-backed micro-guides showing where buried buttons, toggles, and settings actually live
+
+> Visual, screenshot-backed walkthroughs showing where buried features, toggles, and settings actually live.
+
+No walls of text, just the exact click path and annotated screenshots so you can find the button and get back to work.
+
+## Directory
+
+*Coming soon*
+
+## How to Use
+1. Browse the tip folders above or search this page (`Cmd/Ctrl + F`).
+2. Open any tip folder: its `README.md` renders automatically with step-by-step screenshots.
+3. Want to add a missing button? Check [CONTRIBUTING.md](./CONTRIBUTING.md).
