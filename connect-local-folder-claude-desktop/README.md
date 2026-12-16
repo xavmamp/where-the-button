@@ -1,10 +1,14 @@
 # Connect a local folder to Claude Desktop
 
+## Why Bother?
+
 Unlike `File > Open Folder...` (a one-time snapshot inside Claude Code), linking folders here gives Claude a live bridge to your hard drive:
 * **Works in regular chats & Projects:** Combine local files with chat history, web search, and other integrations
 * **Zero setup per chat:** Claude remembers your folders across every new conversation
 * **Live, two-way access:** Claude reads, creates, and edits files directly as you work (no re-uploading)
 * **Multiple folders at once:** Link several projects simultaneously so Claude can cross-reference them
+
+## Where to Look
 
 * **Service:** Claude Desktop (Windows)
 * **Click Path:** `Menu (☰) > File > Settings > Desktop app > Extensions (Manage) > Edit config`
